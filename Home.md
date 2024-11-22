@@ -1,4 +1,4 @@
-# Welcome to the **TrelloBridge** Wiki! 📚**
+# Welcome to the **TrelloBridge** Wiki! 📚
 
 Welcome to the official TrelloBridge Wiki! This space is dedicated to providing all the essential resources for getting started with TrelloBridge, a Java API designed to streamline the integration between your Java application and Trello. Whether you're new to the project or looking for advanced guides, you’ll find everything you need right here.
 
